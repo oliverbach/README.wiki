@@ -4,6 +4,10 @@
 
 [滑雪初学者的注意事项](https://jingyan.baidu.com/article/1974b289d81afcf4b1f7741a.html)
 
+[瞻仰大牛](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
+
+***
+
 #### 滑雪装备
 <table>
 	<tr>
@@ -50,3 +54,7 @@
 舒适：保温杯等，建议不带太多东西，不然需要多租用柜子 
 
 
+
+***
+
+***
