@@ -1,12 +1,15 @@
-### 滑雪须知
-#### 滑雪教程
+滑雪须知
+===
+滑雪教程
+---
 [南山滑雪教程101-初学者](https://v.youku.com/v_show/id_XNDg2Mjc1NjQw.html?spm=a2hfx.9903432.collectVideo.5~5!44~5~5~A)
 
 [滑雪初学者的注意事项](https://jingyan.baidu.com/article/1974b289d81afcf4b1f7741a.html)
 
-[![滑雪风景篇](https://dushi.singtao.ca/toronto/wp-content/uploads/dushi_toronto/2013/11/2017-11-01_152528.jpg)](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
+[![滑雪风景篇](https://dushi.singtao.ca/toronto/wp-content/uploads/dushi_toronto/2013/11/2017-11-01_152528.jpg)](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A "滑雪风景篇")
 
-#### 滑雪装备
+滑雪装备
+---
 <table>
 	<tr>
 		<th> 滑雪票包含 </th>
@@ -40,15 +43,12 @@
 	</tr>
 </table>
 
-#### 其他
-穿衣：防风和保暖，不租滑雪服建议冲锋衣+抓绒
-
-防嗮：防晒霜，雪面可反射阳光 
-
-饮食：滑雪场雪场内有各种餐厅，另提供开水 
-
-钱财：建议每个人携带1000左右现金，可以微信提前预定，但现场需要押金400以内 
-
-舒适：保温杯等，建议不带太多东西，不然需要多租用柜子 
+其他
+---
+* 穿衣：防风和保暖，不租滑雪服建议冲锋衣+抓绒
+* 防嗮：防晒霜，雪面可反射阳光 
+* 饮食：滑雪场雪场内有各种餐厅，另提供开水 
+* 钱财：建议每个人携带1000左右现金，可以微信提前预定，但现场需要押金400以内 
+* 舒适：保温杯等，建议不带太多东西，不然需要多租用柜子 
 
 
