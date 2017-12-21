@@ -6,7 +6,7 @@
 
 [滑雪风景篇](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
 
-[![滑雪风景篇](/upload/ask/29/W/WebMole_Youtube_Video.png)](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
+<iframe height=498 width=510 src='http://player.youku.com/embed/XMzUzMTEyNzA0' frameborder=0 'allowfullscreen'></iframe>
 
 #### 滑雪装备
 <table>
