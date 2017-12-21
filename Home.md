@@ -7,6 +7,7 @@
 [滑雪风景篇](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
 
 <iframe height=498 width=510 src='http://player.youku.com/embed/XMzUzMTEyNzA0' frameborder=0 'allowfullscreen'></iframe>
+   <video controls="" preload="none" poster="http://media.w3.org/2010/05/sintel/poster.png"><source src="http://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4"><source src="http://media.w3.org/2010/05/sintel/trailer.webm" type="video/webm"><source src="http://media.w3.org/2010/05/sintel/trailer.ogv" type="video/ogg"><p>Your user agent does not support the HTML5 Video element.</p></video>
 
 #### 滑雪装备
 <table>
