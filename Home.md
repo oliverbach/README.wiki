@@ -4,7 +4,7 @@
 
 [滑雪初学者的注意事项](https://jingyan.baidu.com/article/1974b289d81afcf4b1f7741a.html)
 
-[滑雪风景篇](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
+[![滑雪风景篇](https://dushi.singtao.ca/toronto/wp-content/uploads/dushi_toronto/2013/11/2017-11-01_152528.jpg)](https://v.youku.com/v_show/id_XMzUzMTEyNzA0.html?spm=a2hfx.9903432.collectVideo.5~5!134~5~5~A)
 
 #### 滑雪装备
 <table>
